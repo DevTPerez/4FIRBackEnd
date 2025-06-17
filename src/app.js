@@ -4,8 +4,8 @@ const bodyParser = require('body-parser');
 const passport = require('passport');
 const flash = require('connect-flash');
 const session = require('express-session');
-const RedisStore = require('connect-redis').default;
 const Redis = require('ioredis');
+const { RedisStore } = require('connect-redis');
 const passportConfig = require('./config/passaportConfig');
 const cookieParser = require("cookie-parser");
 const multer = require('multer');
@@ -24,7 +24,15 @@ console.log("🌐 FRONTEND_URL:", process.env.FRONTEND_URL);
 let sessionStore;
 if (process.env.NODE_ENV === 'production') {
   const redisClient = new Redis(process.env.REDIS_URL);
-  sessionStore = new RedisStore({ client: redisClient });
+
+  redisClient.on("connect", () => console.log("✅ Redis conectado"));
+  redisClient.on("error", (err) => console.error("❌ Redis ERRO:", err));
+
+  sessionStore = new RedisStore({
+    client: redisClient,
+    prefix: "sess:", // opcional
+  });
+
   console.log('🔴 Usando Redis para sessão');
 } else {
   const MemoryStore = require('memorystore')(session);
@@ -38,13 +46,13 @@ app.use(
     secret: process.env.SESSION_SECRET || 'secretpassword',
     resave: false,
     saveUninitialized: false,
-    cookie: { 
+    cookie: {
       secure: process.env.NODE_ENV === 'production',
-      sameSite: 'None'
-     }
-  }),
-
+      sameSite: 'None',
+    },
+  })
 );
+
 console.log("🟢app.use")
 
 const allowedOrigins = [
