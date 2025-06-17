@@ -17,7 +17,6 @@ const app = express();
 app.use('/assets', express.static(path.join(process.cwd(), 'assets')));
 
 app.use(cookieParser());
-// 🚀 Mostra a URL do frontend para depuração
 console.log("🌐 FRONTEND_URL:", process.env.FRONTEND_URL);
 
 // Configuração da sessão
@@ -30,7 +29,7 @@ if (process.env.NODE_ENV === 'production') {
 
   sessionStore = new RedisStore({
     client: redisClient,
-    prefix: "sess:", // opcional
+    prefix: "sess:", 
   });
 
   console.log('🔴 Usando Redis para sessão');
@@ -53,7 +52,6 @@ app.use(
   })
 );
 
-console.log("🟢app.use")
 
 const allowedOrigins = [
     
