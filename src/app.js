@@ -14,7 +14,13 @@ const path = require('path');
 
 const app = express();
 
-app.use('/assets', express.static(path.join(process.cwd(), 'assets')));
+app.use('/assets', express.static('/assets', {
+  setHeaders: (res, filePath) => {
+    if (!filePath.match(/\.(jpg|jpeg|png|gif|webp|svg)$/i)) {
+      res.status(403).end('Forbidden');
+    }
+  }
+}));
 
 app.use(cookieParser());
 console.log("🌐 FRONTEND_URL:", process.env.FRONTEND_URL);
