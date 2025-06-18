@@ -39,6 +39,7 @@ const registerContact = async (name, company, email, message) => {
             `INSERT INTO fir_contacts (name, company, email, message) VALUES (?, ?, ?, ?)`,
             [name, company, email, message]
         );
+        return result.insertId;
     } catch (error) {
         console.error('Erro ao registrar contato:', error);
         throw error; 

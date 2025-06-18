@@ -22,7 +22,7 @@ const registerContact = async (req, res) => {
             return res.status(400).send({ message: 'Todos os campos são obrigatórios' });
         }
         const data = await userModels.registerContact(name, company, email, message);
-        res.status(201).json("");
+        res.status(201).json({ message: "Contato registrado com sucesso" });
 
     } catch (error) {
             console.error("Erro no registerContact:", error);
