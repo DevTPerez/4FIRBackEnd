@@ -34,6 +34,7 @@ const getDynamicContent = async (slug, language) => {
 }
 
 const registerContact = async (name, company, email, message) => {
+    
     try {
         const [result] = await connection.execute(
             `INSERT INTO fir_contacts (name, company, email, message) VALUES (?, ?, ?, ?)`,

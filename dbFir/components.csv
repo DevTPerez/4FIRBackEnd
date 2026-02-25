@@ -1,0 +1,57 @@
+﻿component_id;key;admin_description;component
+1;HeaderTittle;Titudo do Header;TextBlock
+2;HeaderLogo;Logo do Header;ImageBlock
+3;RequestContact;Botão Solicitar Contactos;ButtonBlock
+4;HeaderText;Texto do Header;TextBlock
+5;BgHeader;Bg do Header;ImageBlock
+6;learnMore;Botão Saiba Mais;ButtonBlock
+7;whatWeDo;O que fazemos;TextBlock
+8;interactiveSolution;Soluções Interativas;TextBlock
+9;serviceManagement;Gestão de Atendimento;TextBlock
+10;customSoftware;Software Personalizado;TextBlock
+11;digitalAdvertising;Publicidade Digital;TextBlock
+14;iSolutionIcon;Icone Sol Interativa;ImageBlock
+15;sManagementIcon;Icone Gestão de Ate.;ImageBlock
+16;cSoftwareIcon;Icone Sfw Personalizado;ImageBlock
+17;digitalAdvIcon;Icone Pub Digital;ImageBlock
+18;dcmRetail;DCM Retail;TextBlock
+19;dcmDescription;Descrição DCM;TextBlock
+20;ledWall;LED WALLS;TextBlock
+21;ledwallDescription;Descrição Ledwall;TextBlock
+22;dynamicTags;ETIQUETAS DINÂMICAS;TextBlock
+23;dynamicTagsdesc;Descrição Etiquetas Eletronicas;TextBlock
+24;digitalMupi;MUPIS DIGITAIS;TextBlock
+25;mupiDescription;Descrição Mupis Digital;TextBlock
+26;ledwallImgs;Imagem Ledwall;ImageBlock
+27;dcmImages;Imagem DCM;ImageBlock
+28;mupiImages;Imagem Mupi;ImageBlock
+29;tagImages;Imagem tags;ImageBlock
+30;featuredProducts;Produtos em destaque;TextBlock
+31;iSolutionText;Texto Sol Interativa;TextBlock
+32;iSolutionImage;Imagem Sol Interativa;ImageBlock
+33;sManagementText;Texto Gestão de Ate.;TextBlock
+34;sManagementImage;Imagem Gestão de Ate.;ImageBlock
+35;cSoftwareText;Texto Sfw Personalizado;TextBlock
+36;cSoftwareImage;Texto Sfw Personalizado;ImageBlock
+37;digitalAdvText;Texto Pub Digital;TextBlock
+38;digitalAdvImage;Imagem Pub Digital;ImageBlock
+39;successStories;Casos de SUcesso;TextBlock
+40;eachMemory;Titulo Cada Memoria;TextBlock
+41;eachBrand;Texto Cada Marca;TextBlock
+42;knowMore;Botao Saber Mais;ButtonBlock
+43;imgCase1;Imagem Case 1;ImageBlock
+44;imgCase2;Imagem Case 2;ImageBlock
+45;imgCase3;Imagem Case 3;ImageBlock
+66;titleCase1;Titulo  Case 1;TextBlock
+67;titleCase2;Titulo  Case 2;TextBlock
+68;titleCase3;Titulo  Case 3;TextBlock
+69;txtCase1;Texto Case 1;TextBlock
+70;txtCase2;Texto Case 2;TextBlock
+71;txtCase3;Texto Case 3;TextBlock
+72;titleSolutions;Titulo Solucoes;TextBlock
+73;readyToTransform;Pronto para TRANSFORMAR;TextBlock
+74;email;Email;TextBlock
+75;address;Endereco;TextBlock
+76;copyright;Direitos Reservados;TextBlock
+77;privacyPolicy;Politica de Privacidade;TextBlock
+78;sendContact;Enviar Contacto;ButtonBlock

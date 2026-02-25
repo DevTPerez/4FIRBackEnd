@@ -1,4 +1,5 @@
 const userModels = require('../models/models');
+const  emailService = require( '../services/emailService');
 
 const getDynamicContent = async (req, res) => {
     try {
@@ -21,6 +22,7 @@ const registerContact = async (req, res) => {
         if(!name || !company || !email || !message) {
             return res.status(400).send({ message: 'Todos os campos são obrigatórios' });
         }
+        emailService.sendEmail(name, company, email, message);
         const data = await userModels.registerContact(name, company, email, message);
         res.status(201).json({ message: "Contato registrado com sucesso" });
 
